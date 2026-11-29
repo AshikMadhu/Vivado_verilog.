@@ -1,9 +1,11 @@
 <div align="center">
 
-<!-- HERO ANIMATION -->
-<img src="assets/fpga-circuit-banner.gif" width="100%" alt="AMD Vivado FPGA circuit animation" />
+<!-- ═════════════════════ HERO ANIMATION ═════════════════════ -->
 
-<br/>
+<img src="assets/AMD%20Vivado%20Installation%20Guide%20Animation-3.gif"
+     width="100%"
+     alt="AMD Vivado 2023.2 animated installation guide"/>
+
 <br/>
 
 # ⚡ AMD VIVADO 2023.2
@@ -14,20 +16,18 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/VIVADO-2023.2-E5243B?style=for-the-badge&logo=amd&logoColor=white" />
-<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/EDITION-ML_STANDARD-7856D8?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FOCUS-FPGA_%7C_VERILOG-00A6A6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/VERSION-2023.2-E5243B?style=for-the-badge&logo=amd&logoColor=white"/>
+<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/EDITION-ML_STANDARD-7856D8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-FPGA_%7C_VERILOG-00A6A6?style=for-the-badge"/>
 
-<br/>
-<br/>
+<br/><br/>
 
 <a href="https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2023-2.html">
-  <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20VIVADO%202023.2-Official%20AMD%20Download-E5243B?style=for-the-badge" alt="Download Vivado 2023.2" />
+<img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20VIVADO%202023.2-Official%20AMD%20Download-E5243B?style=for-the-badge" alt="Download Vivado 2023.2"/>
 </a>
 
-<br/>
-<br/>
+<br/><br/>
 
 <sub>A beginner-friendly installation guide for students, FPGA enthusiasts and Verilog learners.</sub>
 
@@ -35,7 +35,7 @@
 
 ---
 
-## 🚀 Start here
+## 🚀 Start Here
 
 You don't need to download a 100 GB installation image.
 
@@ -45,85 +45,112 @@ For a regular Windows installation, AMD provides a much smaller **203.13 MB Web 
 
 ### THE DOWNLOAD YOU NEED
 
-<img src="https://img.shields.io/badge/FILE-Windows%20Web%20Installer-E5243B?style=flat-square&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/SIZE-203.13%20MB-00A6A6?style=flat-square" />
-<img src="https://img.shields.io/badge/FORMAT-.EXE-7856D8?style=flat-square" />
-
-<br/>
+<img src="https://img.shields.io/badge/WINDOWS_WEB_INSTALLER-203.13_MB-E5243B?style=for-the-badge"/>
 
 **AMD Unified Installer for FPGAs & Adaptive SoCs 2023.2**
 
-[**OPEN OFFICIAL AMD DOWNLOAD PAGE ↗**](https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2023-2.html)
+<a href="https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2023-2.html">
+
+**OPEN OFFICIAL AMD DOWNLOAD PAGE ↗**
+
+</a>
 
 </div>
 
-> 💡 **Remember:** Sign in using your own AMD account when the installer asks for it. You do not need to download the entire 103.92 GB SFD image for this installation method.
+### ✅ Before You Begin
 
-### ✅ Before you begin
-
-Make sure you have:
-
-- A 64-bit Windows PC.
-- A working internet connection.
-- An AMD account.
-- Enough free disk space for your selected tools and FPGA devices.
+| Requirement | What you need |
+|---|---|
+| 💻 Computer | 64-bit Windows PC |
+| 🔐 Account | Your own AMD account |
+| 🌐 Connection | Stable internet access |
+| 💾 Storage | Enough space for selected components |
 
 <details>
 <summary>🖥️ Windows compatibility</summary>
 
 AMD's Vivado 2023.2 documentation lists these supported Windows configurations:
 
-| Operating system | Supported versions |
-|---|---|
-| Windows 10 Professional / Enterprise | 21H2, 22H2 |
-| Windows 11 | 21H2, 22H2 |
+- Windows 10 Professional / Enterprise: 21H2 and 22H2.
+- Windows 11: 21H2 and 22H2.
 
 Other Windows releases and Home editions are not listed in this release's supported OS table. This does not necessarily mean they cannot run the software.
 
-[View AMD's official compatibility documentation ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Supported-Operating-Systems)
+[View official compatibility documentation ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Supported-Operating-Systems)
 
 </details>
 
 ---
 
-## 📥 01 — Download the installer
+## 📥 01 — Download Vivado
 
-<sub>GETTING THE CORRECT VERSION</sub>
+<sub>GET THE CORRECT INSTALLER</sub>
 
-**Step 1.** Open the official [AMD Vivado 2023.2 download page](https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2023-2.html).
+**Step 1.** Open the [official AMD Vivado 2023.2 download page](https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2023-2.html).
 
 **Step 2.** Find this section:
 
 `Vivado™ ML Edition – 2023.2 – Oct 19, 2023`
 
-**Step 3.** Locate and download:
-
-`AMD Unified Installer for FPGAs & Adaptive SoCs 2023.2: Windows Self Extracting Web Installer`
-
-### Choose carefully
+**Step 3.** Locate the Windows Self Extracting Web Installer.
 
 <div align="center">
 
-| <img src="https://img.shields.io/badge/RECOMMENDED-00A86B?style=flat-square" /> | <img src="https://img.shields.io/badge/NOT_NEEDED_FOR_THIS_GUIDE-CC3545?style=flat-square" /> |
+<!-- ═════════════════════ DOWNLOAD ANIMATION ═════════════════════ -->
+
+<img src="assets/Neon%20Download%20Pulse_%20Chip%20Activation-1.gif"
+     width="90%"
+     alt="Animated neon download and chip activation visual"/>
+
+<sub>Download Vivado directly from AMD's official website.</sub>
+
+</div>
+
+### Choose the Correct Download
+
+<div align="center">
+
+| ✅ RECOMMENDED | ⚠️ NOT NEEDED FOR THIS GUIDE |
 |:---:|:---:|
-| **Windows Web Installer** | **Full SFD Image** |
-| <img src="https://img.shields.io/badge/203.13_MB-E5243B?style=for-the-badge" /> | <img src="https://img.shields.io/badge/103.92_GB-64748B?style=for-the-badge" /> |
+| **Windows Web Installer** | **Full Single-File Download** |
+| <img src="https://img.shields.io/badge/203.13_MB-E5243B?style=for-the-badge"/> | <img src="https://img.shields.io/badge/103.92_GB-64748B?style=for-the-badge"/> |
 | `.EXE` | `.TAR.GZ` |
 | Downloads selected components | Full installation image |
 
 </div>
 
-For the standard online installation, choose the Windows Web Installer.
+For a normal online installation, choose the Windows Web Installer.
 
-**Important:** Select the original 2023.2 entry, not the separate 2023.2.1 or 2023.2.2 update packages.
+> ⚠️ **Version check:** Select the original 2023.2 entry, not the separate 2023.2.1 or 2023.2.2 update packages.
+
+<details>
+<summary>🐧 Linux users</summary>
+
+AMD provides a separate Linux Self Extracting Web Installer (`.BIN`). The Windows instructions in this guide do not apply to Linux.
+
+[Read AMD's installation documentation ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Installation-Flow)
+
+</details>
 
 ---
 
-## ⚙️ 02 — Run the installer
+## ⚙️ 02 — Install Vivado
 
-<sub>LET'S GET VIVADO SET UP</sub>
+<sub>FOLLOW THE INSTALLATION JOURNEY</sub>
 
-Once the download finishes:
+<div align="center">
+
+<!-- ═════════════════════ INSTALLATION ANIMATION ═════════════════════ -->
+
+<img src="assets/Animated%20Vivado%20Installation%20Walkthrough-2.gif"
+     width="100%"
+     alt="Animated Vivado installation walkthrough"/>
+
+<sub>DOWNLOAD → CONFIGURE → INSTALL → LAUNCH</sub>
+
+</div>
+
+### Step 1 — Run the Installer
 
 1. Open your **Downloads** folder.
 2. Locate the downloaded `.exe` file.
@@ -131,133 +158,88 @@ Once the download finishes:
 4. Verify the publisher if Windows displays a security prompt.
 5. Click **Next**.
 
-The installer will open and guide you through the configuration process.
-
----
-
-## 🔐 03 — Sign in to AMD
-
-The Unified Installer requires AMD account credentials for the web-installation flow.
+### Step 2 — Sign In to AMD
 
 - Enter your AMD account email and password.
 - New users can choose the registration option.
 - Complete any account verification requested.
 
-<sub>Use your own AMD account rather than sharing credentials.</sub>
+Use your own AMD account.
 
----
+### Step 3 — Select the Installation Method
 
-## 🧩 04 — Select the installation options
+Choose:
 
-This is the most important part of the setup.
+`Download and Install Now`
 
-Follow these selections:
+This is the online installation method covered in this guide.
 
-<div align="center">
+### Step 4 — Select the Product
 
-<img src="https://img.shields.io/badge/01_INSTALLATION_METHOD-7856D8?style=flat-square" />
+Choose:
 
-### Download and Install Now
+`Vivado`
 
-Downloads and installs only the components you select.
+Continue with **Next**.
 
-<br/>
+### Step 5 — Select the Edition
 
-<img src="https://img.shields.io/badge/02_PRODUCT-0078D4?style=flat-square" />
+Choose:
 
-### Vivado
+`Vivado ML Standard`
 
-Select Vivado as the product to install.
+This edition is suitable for the general design workflow covered here. AMD states that ML Standard does not require a separate FLEX license.
 
-<br/>
-
-<img src="https://img.shields.io/badge/03_EDITION-00A6A6?style=flat-square" />
-
-### Vivado ML Standard
-
-Recommended for the general FPGA design workflow covered here.
-
-</div>
-
-### 🎯 Choose your FPGA device family
+### Step 6 — Choose the FPGA Device Family
 
 Select the device family required by your college laboratory or physical FPGA board.
 
-Some examples supported by ML Standard include:
+Examples include:
 
 - Artix-7
 - Spartan-7
-- Selected Zynq-7000 devices
 
-⚠️ **Do not select a device family blindly.** ML Standard does not support every device available in ML Enterprise. Verify your exact FPGA part number in [AMD's supported-device list](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Supported-Devices).
+**Important:** Device support differs between ML Standard and ML Enterprise. Verify your exact FPGA part number using [AMD's supported-device table](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Supported-Devices).
 
-<details>
-<summary>❔ Why choose Vivado ML Standard?</summary>
+### Step 7 — Review and Install
 
-Vivado ML Standard is suitable for the general design workflow described in this guide.
+Before installing, verify:
 
-AMD states that a separate license is not required for Vivado ML Standard. However, some device-specific capabilities may have additional licensing conditions.
+- [ ] Vivado is selected.
+- [ ] ML Standard is selected.
+- [ ] Required FPGA device family is selected.
+- [ ] Sufficient disk space is available.
+- [ ] Installation directory is correct.
 
-[Explore the official device support matrix ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Supported-Devices)
-
-</details>
-
----
-
-## 💾 05 — Review and install
-
-Before starting the installation, review the selected tools and devices.
-
-### Installation checklist
-
-- [ ] Product: Vivado
-- [ ] Edition: ML Standard
-- [ ] Required FPGA device family selected
-- [ ] Installation folder selected
-- [ ] Sufficient disk space available
-
-### 📁 Recommended installation directory
+**Recommended installation directory:**
 
 ```text
 C:\Xilinx
 ```
 
-> ⚠️ **Important:** The installation directory path must not contain spaces.
+> ⚠️ **Important:** The installation directory must not contain spaces.
 
-Once everything is correct:
+Accept the displayed license agreements, review the Installation Summary and click **Install**.
 
-1. Accept the displayed license agreements.
-2. Review the Installation Summary.
-3. Check the required disk space.
-4. Click **Install**.
-
-Now let AMD download and install the selected components.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/INSTALLATION-IN_PROGRESS-0078D4?style=for-the-badge" />
-
-<sub>Keep your PC connected to the internet and power until installation finishes.</sub>
-
-</div>
+Keep your PC connected to the internet and power while the installation runs.
 
 ---
 
-## 🎉 06 — Launch Vivado
+## 🎉 03 — Launch Vivado
 
-Installation complete? Let's verify it.
+<sub>YOUR INSTALLATION IS COMPLETE</sub>
 
 1. Open the Windows Start menu.
 2. Search for `Vivado 2023.2`.
 3. Launch the application.
 4. Wait for the IDE to open.
-5. Check the version in the About / version information.
+5. Verify the version in the About / version information.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/✓-INSTALLATION_COMPLETE-00A86B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/✓-INSTALLATION_COMPLETE-00A86B?style=for-the-badge"/>
 
-### You're ready to build!
+### You're Ready to Build!
 
 **Write Verilog. Design digital circuits. Explore FPGA development.**
 
@@ -266,17 +248,17 @@ Installation complete? Let's verify it.
 <details>
 <summary>🔌 Do I need cable drivers?</summary>
 
-Not for simply opening Vivado, writing HDL source files or running behavioral simulations.
+Cable drivers are needed when connecting to and programming supported physical FPGA hardware.
 
-Cable drivers become relevant when connecting to and programming supported physical FPGA hardware.
+They are not required just to open the IDE or work with HDL files and behavioral simulation.
 
-[AMD 2023.2 Cable Driver Instructions ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Installing-Cable-Drivers)
+[AMD Cable Driver Instructions ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Installing-Cable-Drivers)
 
 </details>
 
 ---
 
-## 🗺️ Your installation journey
+## 🗺️ Installation Roadmap
 
 A quick visual summary of the entire process:
 
@@ -304,46 +286,46 @@ flowchart TD
 
 ---
 
-## 🛠️ Common problems
+## 🛠️ Common Problems
 
 <details>
 <summary>❌ I downloaded a huge 103.92 GB file.</summary>
 
 You selected the Full Single-File Download (SFD).
 
-Return to the original 2023.2 section and select the 203.13 MB Windows Self Extracting Web Installer.
+Return to the AMD 2023.2 page and select the 203.13 MB Windows Web Installer.
 
 </details>
 
 <details>
-<summary>🔐 The installer is asking for an AMD account.</summary>
+<summary>🔐 The installer asks for an AMD account.</summary>
 
-Sign in with your own AMD account. If you do not have one, create an account through AMD's official website.
+Sign in using your own AMD account or create one through AMD's official website.
 
 </details>
 
 <details>
-<summary>🌐 Download failed or HTTP 403 / Forbidden appeared.</summary>
+<summary>🌐 Download failed or HTTP 403 appeared.</summary>
 
 Try signing in again, restarting the download, or using another browser or trusted network.
 
-Do not run incomplete downloads or use unofficial installer mirrors.
+Do not run incomplete downloads or use unofficial mirrors.
 
-[AMD Download Verification Guide ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Download-Verification)
+[AMD Download Verification ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Download-Verification)
 
 </details>
 
 <details>
-<summary>💽 The installer says there is insufficient disk space.</summary>
+<summary>💾 There is insufficient disk space.</summary>
 
-Return to the device and component selection screens. Select only what your course or FPGA board requires, then review the Installation Summary again.
+Select only the components and FPGA device families required by your course or board. Review the Installation Summary again.
 
 </details>
 
 <details>
 <summary>📂 The installation directory is rejected.</summary>
 
-Use a simple path without spaces, such as:
+Use a folder path without spaces, such as:
 
 `C:\Xilinx`
 
@@ -352,7 +334,7 @@ Use a simple path without spaces, such as:
 <details>
 <summary>⚡ The installer cannot connect to the internet.</summary>
 
-Check your internet connection and whether a firewall, proxy, or network policy is blocking the installer.
+Check your connection and whether a firewall, proxy, or college network policy is blocking the installer.
 
 [AMD Internet Connection Troubleshooting ↗](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Resolve-Internet-Connection-Issues)
 
@@ -360,9 +342,7 @@ Check your internet connection and whether a firewall, proxy, or network policy 
 
 ---
 
-## 📚 Official resources
-
-Always prefer AMD's official documentation when checking installation requirements or device compatibility.
+## 📚 Official Resources
 
 | Resource | Documentation |
 |---|---|
@@ -376,20 +356,15 @@ Always prefer AMD's official documentation when checking installation requiremen
 
 <div align="center">
 
-## ⚡ What's next?
+## ⚡ Learn. Design. Build.
 
-**Learn. Design. Simulate. Build.**
+**Your journey into digital design starts here.**
 
-This repository is intended to grow beyond installation instructions, with practical Verilog HDL examples, testbenches and FPGA learning resources.
+<img src="https://img.shields.io/badge/THINK-DIGITAL-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DESIGN-WITH_VERILOG-7856D8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILD-WITH_FPGA-E5243B?style=for-the-badge"/>
 
-<br/>
-
-<img src="https://img.shields.io/badge/THINK-DIGITAL-0078D4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DESIGN-WITH_VERILOG-7856D8?style=for-the-badge" />
-<img src="https://img.shields.io/badge/BUILD-WITH_FPGA-E5243B?style=for-the-badge" />
-
-<br/>
-<br/>
+<br/><br/>
 
 <sub>Made for students exploring digital design and FPGA development.</sub>
 
