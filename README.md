@@ -2,7 +2,7 @@
 
 <!-- ═════════════════════ HERO ANIMATION ═════════════════════ -->
 
-<img src="assets/AMD%20Vivado%20Installation%20Guide%20Animation-3.gif"
+<img src="assets/fpga-circuit-banner.gif"
      width="100%"
      alt="AMD Vivado 2023.2 animated installation guide"/>
 
